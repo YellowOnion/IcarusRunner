@@ -1,0 +1,35 @@
+cabal-version:      3.0
+name:               IcarusRunner
+version:            0.1.0.0
+synopsis:           a thin wrapper around steamcmd to manage and its updates
+-- description:
+license:            OSL-3.0
+license-file:       LICENSE
+author:             Daniel Hill
+maintainer:         daniel@gluo.nz
+-- copyright:
+category:           Game
+build-type:         Simple
+extra-doc-files:    CHANGELOG.md
+-- extra-source-files:
+
+common warnings
+    ghc-options: -Wall
+
+executable IcarusRunner
+    import:           warnings
+    main-is:          Main.hs
+    -- other-modules:
+    -- other-extensions:
+    build-depends:    base ^>=4.20.2.0,
+                      megaparsec,
+                      text,
+                      bytestring,
+                      process,
+                      typed-process,
+                      unix,
+                      async,
+                      directory
+                      
+    hs-source-dirs:   app
+    default-language: GHC2024
